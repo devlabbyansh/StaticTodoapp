@@ -16,7 +16,7 @@ const Dtodoapp = ({Todotask}) => {
           }
         </ul>
 
-        <h1>Todo using Prompt</h1>
+        <h1>Todo useState</h1>
         <ul>
           {
             Todotask.map((t) => (
