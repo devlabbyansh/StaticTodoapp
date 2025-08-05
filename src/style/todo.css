@@ -1,0 +1,22 @@
+h1{
+    color: purple;
+}
+
+
+ul{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+li{
+    list-style: none;
+    width: 50rem;
+    border: 2px solid pink;
+    padding: 2rem;
+    border-radius: 2rem;
+    text-align: center;
+    font-size: 3rem;
+    color: purple;
+    font-weight: 300;
+}
